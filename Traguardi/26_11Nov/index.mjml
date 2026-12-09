@@ -37,32 +37,15 @@
         >
 
         <mj-text
-          >ci avviciniamo all’ultimo mese dell’anno con risultati che confermano
-          la solidità del percorso intrapreso e il valore del contributo di
-          tutti i nostri canali.
+          >siamo entrati nell'ultimo mese dell'anno e nel pieno dello sprint finale per il raggiungimento dei nostri obiettivi, ai quali il digitale continua a contribuire in modo significativo. 
         </mj-text>
         <mj-text
-          >A novembre abbiamo superato i
-          <b>380 milioni di euro di erogato</b> tramite i canali digitali, un
-          traguardo che rappresenta il
-          <b>18,6% della produzione complessiva della Banca</b> e che conferma
-          il ruolo sempre più centrale del digitale nel nostro modello
-          commerciale.
+          >A novembre abbiamo superato i <b>380 milioni di euro di erogato</b> tramite i canali digitali, un traguardo che rappresenta il <b>18,6% della produzione complessiva della Banca in ambito lending</b>. Anche sul fronte dell'acquisizione i numeri sono importanti: oltre <b>68.000 nuovi clienti</b> hanno sottoscritto conti e carte attraverso i canali digitali, contribuendo per il <b>29,7% all'acquisizione complessiva.</b>
         </mj-text>
         <mj-text
-          >Anche sul fronte dell’acquisizione i numeri sono significativi:
-          <b>68.098 nuovi clienti</b> hanno scelto conti e carte attraverso i
-          canali digitali, contribuendo per il 29,7%
-          <b>all’acquisizione totale</b>.</mj-text
+          >Per sostenere questo sprint finale possiamo contare su un ecosistema digitale sempre più ricco di opportunità. Col <b>cashback su Lifestyle</b> diamo più valore agli acquisti dei clienti in un momento particolarmente sensibile come quello natalizio. Con la nuova release dell’app arriva <b>BANCOMAT Pay®</b>, che rende ancora più semplice lo scambio di denaro tra privati. E poi l’evoluzione della <b>sezione Investimenti</b> e la nuova promo <b>prestito che premia</b> con <b>0,5% di sconto sul TAN chi accredita lo stipendio</b>.</mj-text
         >
-        <mj-text
-          >Per continuare su questa strada, abbiamo a disposizione un’offerta
-          ricca di <b>opportunità commerciali</b>, come il <b>cashback</b> sugli
-          acquisti effettuati con la carta presso i brand preferiti della
-          sezione Lifestyle e il nuovo <b>prestito con accredito</b> in arrivo a
-          metà dicembre, che prevede uno <b>sconto dello 0,5% sul TAN</b> per
-          chi accredita lo stipendio o la pensione.</mj-text
-        >
+        <mj-text>Soluzioni che dimostrano come il digitale contribuisca ogni giorno a creare valore per i clienti e a rafforzare la relazione con la Banca nei diversi momenti della loro vita.</mj-text>
 
         <mj-text align="center" font-size="28px" padding="30px 0 20px 0"
           ><b>Ecco qualche dato</b></mj-text
@@ -109,10 +92,7 @@
         ></mj-image>
 
         <mj-text
-          >Finora abbiamo costruito molto,
-          <b>ora è il momento di accelerare</b>: ogni azione può fare la
-          differenza per chiudere l’anno con il risultato che vogliamo
-          raggiungere insieme.</mj-text
+          >Finora abbiamo costruito molto, <b>ora è il momento di accelerare</b>: ogni azione può fare la differenza per chiudere l’anno con il risultato che vogliamo raggiungere insieme.</mj-text
         >
         <mj-text font-weight="bold">Grazie a tutti per il contributo.</mj-text>
 
