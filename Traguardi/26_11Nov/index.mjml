@@ -1,0 +1,130 @@
+<mjml>
+  <mj-head>
+    <mj-attributes>
+      <mj-text
+        align="left"
+        color="#005157"
+        font-family="Open Sans"
+        font-size="20px"
+        line-height="28px"
+      />
+      <mj-section background-color="#fff" />
+    </mj-attributes>
+  </mj-head>
+  <mj-body background-color="#F5F7FA" width="660px">
+    <mj-section background-color="#fff" padding="0px">
+      <mj-column padding="30px 0 20px 0">
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/main/00-LOGHI/BPER.png"
+          width="104px"
+          alt="BPER"
+        ></mj-image>
+      </mj-column>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/Header.png"
+          alt="I numeri della nostra evoluzione digitale."
+          padding="0"
+        ></mj-image>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0 20px">
+      <mj-column>
+        <mj-text color="#005157" padding-top="0"
+          >Care colleghe e cari colleghi,</mj-text
+        >
+
+        <mj-text
+          >entriamo nell’ultimo trimestre dell’anno con un obiettivo chiaro:
+          fare leva su tutte le potenzialità del digitale per imprimere
+          un’accelerazione decisiva al raggiungimento dei target 2026.
+        </mj-text>
+        <mj-text
+          >I risultati ottenuti finora confermano il valore di questo percorso:
+          <b>346 milioni di euro di erogato digitale</b> tra Prestiti e PagaPoi
+          e circa <b>62.200 clienti acquisiti in self</b>, tra conti e carte.
+          Oggi
+          <b
+            >il digitale contribuisce per il 30,2% all’acquisition e per il
+            18,4% al lending</b
+          >
+          della Banca, confermandosi una componente essenziale della nostra
+          strategia di crescita.
+        </mj-text>
+        <mj-text
+          >In questo contesto, novembre porta con sé nuove opportunità
+          commerciali, a partire dal Bank Friday, che rappresenta un'occasione
+          concreta per ampliare il bacino di contatti, acquisire nuovi clienti e
+          sviluppare relazioni di valore attraverso la collaborazione integrata
+          tra canali, persone e competenze.</mj-text
+        >
+
+        <mj-text align="center" font-size="28px" padding="30px 0 20px 0"
+          ><b>Ecco qualche dato</b></mj-text
+        >
+
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/datiOFM.png"
+          alt=""
+        ></mj-image>
+
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/datiLending.png"
+          alt=""
+        ></mj-image>
+
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/datiUnipolMove.png"
+          alt=""
+        ></mj-image>
+
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/datiKPI.png"
+          alt=""
+        ></mj-image>
+
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/datiCarteVendita.png"
+          alt=""
+        ></mj-image>
+
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/datiPolizze.png"
+          alt=""
+        ></mj-image>
+
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/datiMifid.png"
+          alt=""
+        ></mj-image>
+
+        <mj-image
+          src="https://raw.githubusercontent.com/frappaaa/archive/refs/heads/main/Traguardi/26_11Nov/datiWealth.png"
+          alt=""
+        ></mj-image>
+
+        <mj-text
+          >I traguardi raggiunti finora dimostrano quanto il lavoro di squadra
+          possa fare la differenza. Guardiamo agli ultimi mesi del 2026 con
+          energia e fiducia: insieme possiamo trasformare ogni opportunità in
+          nuovo valore per i nostri clienti e risultati rilevanti per la
+          Banca.</mj-text
+        >
+        <mj-text font-weight="bold">Grazie a tutti per il contributo.</mj-text>
+
+        <mj-image
+          alt="Perchè la crescita digitale non è una destinazione, ma un viaggio da fare insieme. Il futuro è appena cominciato."
+          src="https://raw.githubusercontent.com/frappaaa/archive/main/Traguardi/24_05Mag/bannerPromo.png"
+        ></mj-image>
+
+        <mj-image
+          padding="40px 20px 80px 20px"
+          src="https://raw.githubusercontent.com/frappaaa/archive/main/bottomLogo.png"
+          alt="BPER"
+        ></mj-image>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
